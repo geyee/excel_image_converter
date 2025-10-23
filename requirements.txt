@@ -1,0 +1,18 @@
+# WPS Spreadsheet Image Converter Requirements
+# Core Python libraries (included in standard library)
+# - os
+# - sys
+# - argparse
+# - logging
+# - pathlib
+# - zipfile
+# - xml.etree.ElementTree
+# - shutil
+# - tempfile
+# - re
+# - base64
+# - traceback
+
+# Optional dependencies for enhanced functionality
+Pillow>=8.0.0  # For image dimension detection and format info
+openpyxl>=3.0.0  # For additional Excel file support (optional)
